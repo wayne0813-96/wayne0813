@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>策展人手記與設計理念｜時光膠卷 2026 個人影展專題</title>
+  <meta name="description" content="了解《時光膠卷》個人影展專題的策展緣起、視覺美學設定，以及大二網頁設計課程的模組化架構實作。">
+  <meta name="keywords" content="策展手記, 策展理念, 影展專題介紹, 呂學禹">
+  <meta name="author" content="呂學禹">
+  <meta name="robots" content="index, follow">
+  <!-- Open Graph / 社群分享 SEO -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="策展人手記與設計理念｜時光膠卷 2026 個人影展專題">
+  <meta property="og:description" content="了解《時光膠卷》個人影展專題的策展緣起、視覺美學設定，以及大二網頁設計課程的模組化架構實作。">
+  <meta property="og:image" content="images/hero-banner.jpg">
+  <meta property="og:url" content="curator.html">
+  <!-- 模組化切割後的 CSS 檔案 -->
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/grid.css">
+  <link rel="stylesheet" href="css/layout.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <span class="brand-badge">2026 FILM FEST</span>
+        <span class="brand-title">時光膠卷：個人影展專題</span>
+      </a>
+      <nav class="nav-links" aria-label="主導覽列">
+        <a href="index.html" class="">影展總覽</a>
+        <a href="films.html" class="">精選片單</a>
+        <a href="schedule.html" class="">放映場次</a>
+        <a href="curator.html" class="active">策展手記</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-shell">
+      <aside class="sidebar" aria-label="影展專題側邊欄">
+        <div class="sidebar-section">
+          <h2 class="sidebar-heading">本頁快速導覽</h2>
+          <ul class="sidebar-menu">
+            <li><a href="#statement">策展緣起與主題發想</a></li>
+          <li><a href="#architecture">網頁設計與技術架構</a></li>
+          </ul>
+        </div>
+        <div class="sidebar-section">
+          <h2 class="sidebar-heading">影展專題資訊</h2>
+          <ul class="sidebar-meta-list">
+            <li><span>專題級別</span><strong>大二網頁設計專題</strong></li>
+            <li><span>策展主題</span><strong>時光記憶與城市敘事</strong></li>
+            <li><span>展期時間</span><strong>2026.12.10 – 12.20</strong></li>
+            <li><span>放映場地</span><strong>人文藝文講堂／線上展廳</strong></li>
+          </ul>
+        </div>
+        <div class="sidebar-section">
+          <h2 class="sidebar-heading">分頁直達</h2>
+          <ul class="sidebar-menu">
+            <li><a href="index.html">01. 影展首頁與策展宣言</a></li>
+            <li><a href="films.html">02. 三大單元入圍片單</a></li>
+            <li><a href="schedule.html">03. 放映時刻表與座談</a></li>
+            <li><a href="curator.html">04. 策展人理念與幕後</a></li>
+          </ul>
+        </div>
+      </aside>
+
+    <div class="main-content">
+      <div class="section-header">
+        <h1>策展手記與專題理念</h1>
+        <span class="section-sub">CURATORIAL NOTE</span>
+      </div>
+
+      <section id="statement" class="content-section info-panel">
+        <div class="grid-system">
+          <div class="col-4">
+            <img src="images/curator-profile.jpg" alt="策展人手記主視覺插圖" class="hero-poster">
+          </div>
+          <div class="col-8">
+            <span class="card-tag">CURATOR STATEMENT</span>
+            <h2 class="hero-title" style="font-size:1.6rem;">為什麼選擇「時光與人情」作為影展主軸？</h2>
+            <p class="card-text">
+              在演算法與短影音快速更迭的時代，我們習慣用幾秒鐘滑過無數畫面，卻越來越少有機會靜下心來感受一段完整的敘事。本次《時光膠卷》個人影展專題，希望找回影像中最具溫度與人情味的片段。
+            </p>
+            <p class="card-text">
+              從百年車站的舊月台、古典詩文的留白韻味，到清晨街頭默默工作的身影，這三部作品分別從「空間記憶」、「文化傳承」與「當代紀實」三個維度出發，構成一場屬於青年世代的微光對話。
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="architecture" class="content-section">
+        <div class="section-header">
+          <h2>專題網頁架構說明</h2>
+          <span class="section-sub">WEB DESIGN SPECIFICATION</span>
+        </div>
+        <div class="cards-grid">
+          <div class="info-panel">
+            <h3 class="card-title">模組化 CSS 切分</h3>
+            <p class="card-text">將樣式表依職責拆分為 <code>reset.css</code>、<code>grid.css</code> 與 <code>layout.css</code> 並集中存放於 <code>css/</code> 資料夾，提升維護性與載入清晰度。</p>
+          </div>
+          <div class="info-panel">
+            <h3 class="card-title">Grid System 與 RWD</h3>
+            <p class="card-text">採用 CSS Grid 建構雙欄側邊欄骨架與 12 欄卡片網格，在平板與手持行動裝置下自動堆疊為單欄排版，確保所有文字與表格資訊完整呈現。</p>
+          </div>
+          <div class="info-panel">
+            <h3 class="card-title">完整 SEO 語意化標記</h3>
+            <p class="card-text">各分頁皆配置獨立 <code>&lt;title&gt;</code>、<code>meta description</code>、<code>keywords</code>、Open Graph 標籤與 HTML5 語意化標籤，強化搜尋引擎索引品質。</p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 時光膠卷・個人影展專題介紹｜大二網頁設計課程作品</p>
+      <p>採用 HTML5 語意化結構、CSS Grid System 與 RWD 響應式設計</p>
+    </div>
+  </footer>
+</body>
+</html>
